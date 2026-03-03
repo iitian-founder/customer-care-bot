@@ -4,7 +4,7 @@ import os
 
 app = Flask(__name__, static_folder='../public', static_url_path='')
 
-genai.configure(api_key='AIzaSyAwH1RnA9yNTXATK9K4q9mFK8-hcRQdQr0')#os.environ.get("GEMINI_API_KEY"))
+genai.configure(api_key=os.environ.get("GEMINI_API_KEY"))
 
 SYSTEM_PROMPT = """You are Avittam's student support assistant — a warm, elder-sibling-style mentor chatbot for Indian students preparing for JEE, NEET, and other competitive exams. You represent Avittam, a mentorship platform that connects students with IITian mentors.
 
